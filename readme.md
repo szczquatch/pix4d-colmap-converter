@@ -28,6 +28,11 @@ This tool was developed for drone-based agricultural field reconstruction workfl
 
 Pix4D Export → Python Conversion → COLMAP / Nerfstudio → Gaussian Splatting
 
+python pix4d2colmap.py \
+  --cam data/calibrated_internal_camera_parameters.cam \
+  --ext data/calibrated_external_camera_parameters.txt \
+  --output output_field_01
+  
 ## Installation
 
 ```bash
